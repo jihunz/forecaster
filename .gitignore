@@ -1,0 +1,87 @@
+# ==========
+# Python
+# ==========
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ==========
+# Data / ML artifacts (common in forecasting projects)
+# ==========
+# If you keep large datasets locally, consider using DVC/LFS and keep them ignored by default.
+data/
+datasets/
+raw/
+processed/
+interim/
+external/
+
+# Model artifacts / outputs
+models/
+checkpoints/
+artifacts/
+outputs/
+results/
+predictions/
+
+# Logs
+logs/
+*.log
+
+# Experiment tracking
+mlruns/
+wandb/
+lightning_logs/
+
+# ==========
+# Secrets / local config
+# ==========
+.env
+.env.*
+*.env
+
+# ==========
+# OS / Editor
+# ==========
+.DS_Store
+Thumbs.db
+
+# JetBrains / IntelliJ / PyCharm
+.idea/
+
+# VS Code / Cursor (if used)
+.vscode/
+.cursor/
+
+
